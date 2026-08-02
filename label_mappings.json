@@ -1,0 +1,222 @@
+{
+  "target_mapping": {
+    "No": 0,
+    "Yes": 1
+  },
+  "feature_mappings": {
+    "State": {
+      "Alabama": 0,
+      "Alaska": 1,
+      "Arizona": 2,
+      "Arkansas": 3,
+      "California": 4,
+      "Colorado": 5,
+      "Connecticut": 6,
+      "Delaware": 7,
+      "District of Columbia": 8,
+      "Florida": 9,
+      "Georgia": 10,
+      "Guam": 11,
+      "Hawaii": 12,
+      "Idaho": 13,
+      "Illinois": 14,
+      "Indiana": 15,
+      "Iowa": 16,
+      "Kansas": 17,
+      "Kentucky": 18,
+      "Louisiana": 19,
+      "Maine": 20,
+      "Maryland": 21,
+      "Massachusetts": 22,
+      "Michigan": 23,
+      "Minnesota": 24,
+      "Mississippi": 25,
+      "Missouri": 26,
+      "Montana": 27,
+      "Nebraska": 28,
+      "Nevada": 29,
+      "New Hampshire": 30,
+      "New Jersey": 31,
+      "New Mexico": 32,
+      "New York": 33,
+      "North Carolina": 34,
+      "North Dakota": 35,
+      "Ohio": 36,
+      "Oklahoma": 37,
+      "Oregon": 38,
+      "Pennsylvania": 39,
+      "Puerto Rico": 40,
+      "Rhode Island": 41,
+      "South Carolina": 42,
+      "South Dakota": 43,
+      "Tennessee": 44,
+      "Texas": 45,
+      "Utah": 46,
+      "Vermont": 47,
+      "Virgin Islands": 48,
+      "Virginia": 49,
+      "Washington": 50,
+      "West Virginia": 51,
+      "Wisconsin": 52,
+      "Wyoming": 53
+    },
+    "Sex": {
+      "Female": 0,
+      "Male": 1
+    },
+    "GeneralHealth": {
+      "Excellent": 0,
+      "Fair": 1,
+      "Good": 2,
+      "Poor": 3,
+      "Very good": 4
+    },
+    "LastCheckupTime": {
+      "5 or more years ago": 0,
+      "Within past 2 years (1 year but less than 2 years ago)": 1,
+      "Within past 5 years (2 years but less than 5 years ago)": 2,
+      "Within past year (anytime less than 12 months ago)": 3
+    },
+    "PhysicalActivities": {
+      "No": 0,
+      "Yes": 1
+    },
+    "RemovedTeeth": {
+      "1 to 5": 0,
+      "6 or more, but not all": 1,
+      "All": 2,
+      "None of them": 3
+    },
+    "HadAngina": {
+      "No": 0,
+      "Yes": 1
+    },
+    "HadStroke": {
+      "No": 0,
+      "Yes": 1
+    },
+    "HadAsthma": {
+      "No": 0,
+      "Yes": 1
+    },
+    "HadSkinCancer": {
+      "No": 0,
+      "Yes": 1
+    },
+    "HadCOPD": {
+      "No": 0,
+      "Yes": 1
+    },
+    "HadDepressiveDisorder": {
+      "No": 0,
+      "Yes": 1
+    },
+    "HadKidneyDisease": {
+      "No": 0,
+      "Yes": 1
+    },
+    "HadArthritis": {
+      "No": 0,
+      "Yes": 1
+    },
+    "HadDiabetes": {
+      "No": 0,
+      "No, pre-diabetes or borderline diabetes": 1,
+      "Yes": 2,
+      "Yes, but only during pregnancy (female)": 3
+    },
+    "DeafOrHardOfHearing": {
+      "No": 0,
+      "Yes": 1
+    },
+    "BlindOrVisionDifficulty": {
+      "No": 0,
+      "Yes": 1
+    },
+    "DifficultyConcentrating": {
+      "No": 0,
+      "Yes": 1
+    },
+    "DifficultyWalking": {
+      "No": 0,
+      "Yes": 1
+    },
+    "DifficultyDressingBathing": {
+      "No": 0,
+      "Yes": 1
+    },
+    "DifficultyErrands": {
+      "No": 0,
+      "Yes": 1
+    },
+    "SmokerStatus": {
+      "Current smoker - now smokes every day": 0,
+      "Current smoker - now smokes some days": 1,
+      "Former smoker": 2,
+      "Never smoked": 3
+    },
+    "ECigaretteUsage": {
+      "Never used e-cigarettes in my entire life": 0,
+      "Not at all (right now)": 1,
+      "Use them every day": 2,
+      "Use them some days": 3
+    },
+    "ChestScan": {
+      "No": 0,
+      "Yes": 1
+    },
+    "RaceEthnicityCategory": {
+      "Black only, Non-Hispanic": 0,
+      "Hispanic": 1,
+      "Multiracial, Non-Hispanic": 2,
+      "Other race only, Non-Hispanic": 3,
+      "White only, Non-Hispanic": 4
+    },
+    "AgeCategory": {
+      "Age 18 to 24": 0,
+      "Age 25 to 29": 1,
+      "Age 30 to 34": 2,
+      "Age 35 to 39": 3,
+      "Age 40 to 44": 4,
+      "Age 45 to 49": 5,
+      "Age 50 to 54": 6,
+      "Age 55 to 59": 7,
+      "Age 60 to 64": 8,
+      "Age 65 to 69": 9,
+      "Age 70 to 74": 10,
+      "Age 75 to 79": 11,
+      "Age 80 or older": 12
+    },
+    "AlcoholDrinkers": {
+      "No": 0,
+      "Yes": 1
+    },
+    "HIVTesting": {
+      "No": 0,
+      "Yes": 1
+    },
+    "FluVaxLast12": {
+      "No": 0,
+      "Yes": 1
+    },
+    "PneumoVaxEver": {
+      "No": 0,
+      "Yes": 1
+    },
+    "TetanusLast10Tdap": {
+      "No, did not receive any tetanus shot in the past 10 years": 0,
+      "Yes, received Tdap": 1,
+      "Yes, received tetanus shot but not sure what type": 2,
+      "Yes, received tetanus shot, but not Tdap": 3
+    },
+    "HighRiskLastYear": {
+      "No": 0,
+      "Yes": 1
+    },
+    "CovidPos": {
+      "No": 0,
+      "Tested positive using home test without a health professional": 1,
+      "Yes": 2
+    }
+  }
+}
